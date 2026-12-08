@@ -19,7 +19,7 @@ Dann zu Claude z. B. sagen: *„Lies die README, hier ist das Beep-Log meiner Fr
 1. **Warten**, bis die Beeps bei ihr wieder auftreten.
 2. **Bei ihr im Terminal ausführen** (direkt oder per Bildschirmfreigabe):
    ```bash
-   curl -fsSL https://gist.githubusercontent.com/dervondenbergen/5bd5402b2d91d7aac5c50a0c246d1754/raw/beep-log.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/dervondenbergen/mac-beep-debug/main/beep-log.sh | bash
    ```
    Für einen längeren Zeitraum: `… | bash -s 3d` (Standard ist `1d`).
 3. Das Ergebnis liegt dann **in ihrer Zwischenablage** und unter `~/Desktop/beep-log.txt`.
@@ -28,7 +28,7 @@ Dann zu Claude z. B. sagen: *„Lies die README, hier ist das Beep-Log meiner Fr
    - oder sie schickt es per WhatsApp, Mail oder AirDrop.
 5. Log an Claude geben und auswerten (siehe unten).
 
-Gist: <https://gist.github.com/dervondenbergen/5bd5402b2d91d7aac5c50a0c246d1754> (secret). Das Skript liegt identisch auch hier im Repo: [`beep-log.sh`](beep-log.sh). Wenn du es änderst, den Gist auch aktualisieren: `gh gist edit 5bd5402b2d91d7aac5c50a0c246d1754 beep-log.sh`.
+Der Befehl lädt [`beep-log.sh`](beep-log.sh) direkt aus diesem (öffentlichen) Repo. Änderungen am Skript sind nach dem Push sofort für sie verfügbar. Das CDN kann bis zu ~5 Minuten cachen.
 
 ## Was das Skript ausgibt
 
